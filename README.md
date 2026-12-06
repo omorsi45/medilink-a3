@@ -1,6 +1,14 @@
+<div align="center">
+
 # MediLink A3
 
-Small MediLink appointment and reminder module I use for COMP 354 Assignment 3 (Software Engineering Management in Practice). The code is small on purpose. The point of the repo is the workflow around it: issues, labels, PRs, the Definition of Done, the incident write-up and the metrics.
+**Small MediLink appointment and reminder module I use for COMP 354 Assignment 3 (Software Engineering Management in Practice).**
+
+</div>
+
+---
+
+The code is small on purpose. The point of the repo is the workflow around it: issues, labels, PRs, the Definition of Done, the incident write-up and the metrics.
 
 Individual submission: Omar Morsi (40236376).
 
